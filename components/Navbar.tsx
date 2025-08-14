@@ -14,22 +14,26 @@ interface NavLinkProps {
   onClick?: () => void;
 }
 
-const NavLink = ({ href, children, isActive, onClick }: NavLinkProps) => (
-  <Link
-    href={href}
-    onClick={onClick}
-    className={`relative px-3 py-2 text-sm font-medium transition-colors ${
-      isActive ? 'text-foreground' : 'text-foreground/80 hover:text-foreground'
-    }`}
-  >
-    {children}
-    <span 
-      className={`absolute bottom-0 left-1/2 w-8 h-0.5 bg-gradient-to-r from-primary to-accent -translate-x-1/2 transition-all duration-300 ${
-        isActive ? 'opacity-100' : 'opacity-0'
+const NavLink = ({ href, children, isActive, onClick }: NavLinkProps) => {
+  return (
+    <Link
+      href={href}
+      onClick={onClick}
+      className={`relative px-4 py-3 text-sm font-medium transition-colors ${
+        isActive 
+          ? 'text-foreground font-semibold' 
+          : 'text-foreground/60 hover:text-foreground/90'
       }`}
-    ></span>
-  </Link>
-);
+    >
+      {children}
+      <span 
+        className={`absolute bottom-0 left-0 w-full h-0.5 bg-gradient-to-r from-red-500 via-red-400 to-red-500 transition-all duration-300 ${
+          isActive ? 'opacity-100' : 'opacity-0'
+        }`}
+      ></span>
+    </Link>
+  );
+};
 
 export default function Navbar() {
   const [mounted, setMounted] = useState(false);
@@ -79,7 +83,7 @@ export default function Navbar() {
           <div className="flex-1 flex items-center justify-end ml-6">
             <div className="hidden md:flex items-center space-x-6">
               {navLinks.map((link) => (
-                <div key={link.name}>
+                <div key={link.name} className="relative">
                   <NavLink
                     href={link.href}
                     isActive={isActive(link.href)}

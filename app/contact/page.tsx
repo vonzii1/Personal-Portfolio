@@ -19,7 +19,7 @@ export default function ContactPage() {
               {/* Email */}
               <a 
                 href="mailto:pediengcovonne@gmail.com"
-                className="group flex items-center p-4 rounded-xl border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10 hover:-translate-y-1"
+                className="bg-card/50 backdrop-blur-lg rounded-2xl p-6 shadow-lg transition-shadow group flex items-center p-4 rounded-xl hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10 hover:-translate-y-1"
               >
                 <div className="p-3 bg-primary/10 rounded-lg mr-4 group-hover:bg-primary/20 transition-all duration-300 group-hover:scale-110">
                   <FiMail className="text-2xl text-primary group-hover:scale-110 transition-transform duration-300" />
@@ -35,7 +35,7 @@ export default function ContactPage() {
                 href="https://github.com/Vonzxii" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="group flex items-center p-4 rounded-xl border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10 hover:-translate-y-1"
+                className="bg-card/50 backdrop-blur-lg rounded-2xl p-6 shadow-lg transition-shadow group flex items-center p-4 rounded-xl hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10 hover:-translate-y-1"
               >
                 <div className="p-3 bg-primary/10 rounded-lg mr-4 group-hover:bg-primary/20 transition-all duration-300 group-hover:scale-110">
                   <FiGithub className="text-2xl text-primary group-hover:scale-110 transition-transform duration-300" />
@@ -51,7 +51,7 @@ export default function ContactPage() {
                 href="https://www.linkedin.com/in/vonne-carlo-pediengco-a47a3b258/" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="group flex items-center p-4 rounded-xl border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10 hover:-translate-y-1"
+                className="bg-card/50 backdrop-blur-lg rounded-2xl p-6 shadow-lg transition-shadow group flex items-center p-4 rounded-xl hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10 hover:-translate-y-1"
               >
                 <div className="p-3 bg-primary/10 rounded-lg mr-4 group-hover:bg-primary/20 transition-all duration-300 group-hover:scale-110">
                   <FiLinkedin className="text-2xl text-primary group-hover:scale-110 transition-transform duration-300" />
@@ -67,7 +67,7 @@ export default function ContactPage() {
                 href="https://www.instagram.com/super_mariooovon/" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="group flex items-center p-4 rounded-xl border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10 hover:-translate-y-1"
+                className="bg-card/50 backdrop-blur-lg rounded-2xl p-6 shadow-lg transition-shadow group flex items-center p-4 rounded-xl hover:border-primary/50 transition-all duration-300 hover:shadow-lg hover:shadow-primary/10 hover:-translate-y-1"
               >
                 <div className="p-3 bg-primary/10 rounded-lg mr-4 group-hover:bg-primary/20 transition-all duration-300 group-hover:scale-110">
                   <FiInstagram className="text-2xl text-primary group-hover:scale-110 transition-transform duration-300" />
@@ -79,7 +79,7 @@ export default function ContactPage() {
               </a>
             </div>
             
-            <div className="pt-8">
+            <div className="bg-card/50 backdrop-blur-lg rounded-2xl p-6 shadow-lg pt-8">
               <h2 className="text-xl font-semibold mb-4">Or send me a message</h2>
               <form className="space-y-4">
                 <div>
@@ -87,7 +87,7 @@ export default function ContactPage() {
                   <input
                     type="text"
                     id="name"
-                    className="w-full px-4 py-2 rounded-lg bg-background border border-border focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors"
+                    className="bg-card/50 backdrop-blur-lg rounded-2xl p-6 shadow-lg w-full px-4 py-2 rounded-lg bg-background focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors"
                     placeholder="Your name"
                   />
                 </div>
@@ -97,7 +97,7 @@ export default function ContactPage() {
                   <input
                     type="email"
                     id="email"
-                    className="w-full px-4 py-2 rounded-lg bg-background border border-border focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors"
+                    className="bg-card/50 backdrop-blur-lg rounded-2xl p-6 shadow-lg w-full px-4 py-2 rounded-lg bg-background focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors"
                     placeholder="your.email@example.com"
                   />
                 </div>
@@ -107,7 +107,7 @@ export default function ContactPage() {
                   <textarea
                     id="message"
                     rows={5}
-                    className="w-full px-4 py-2 rounded-lg bg-background border border-border focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors resize-none"
+                    className="bg-card/50 backdrop-blur-lg rounded-2xl p-6 shadow-lg w-full px-4 py-2 rounded-lg bg-background focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors resize-none"
                     placeholder="Your message..."
                   ></textarea>
                 </div>
